@@ -1,0 +1,4 @@
+makefile
+test-framework/
+*.out
+test*.c
